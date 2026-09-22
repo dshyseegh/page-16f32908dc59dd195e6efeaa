@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "999ec0645e4cbc195ff89b86",
+  "owner": "dshyseegh",
+  "repo": "page-16f32908dc59dd195e6efeaa",
+  "title": "Novabroad",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "16f32908dc59dd195e6efeaa",
+      "a": "Novabroad",
+      "b": "2027官方最新地址导航",
+      "entity": "Novabroad",
+      "brand": "Novabroad",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "61eeee27bad01e94c091a85302db50797f599b617d80874a5b4346c9968e21be",
+      "content": {
+        "primary_entity": "Novabroad",
+        "keyword1": "Novabroad",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选择配套客户端，手机、电脑与路由器各有对应方案。",
+          "AI_CLIENTS_TITLE": "客户端匹配",
+          "AI_CLOSING_TEXT": "选好套餐并在对应客户端导入订阅，即可开始使用 Novabroad。",
+          "AI_CLOSING_TITLE": "开始配置",
+          "AI_DESCRIPTION": "，围绕不同设备的使用场景提供订阅服务，套餐覆盖基础版、旗舰版与团队版，按月或按年付费均可。基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB 流量、支持 5 台设备并加入 IPLC 专线游戏加速优化，团队版每月 1000GB 流量、支持 20 台设备与定制路由。各档位均可解锁流媒体，按年付可节省费用，依据设备数量和月流量挑选更合适的方案。",
+          "AI_FEATURES_INTRO": "从流量、设备数和节点线路三个角度挑选套餐。",
+          "AI_FEATURES_TITLE": "套餐考量",
+          "AI_FEATURE_TEXT_1": "基础版 100GB 适合单人轻量使用；旗舰版 300GB 满足日常追剧与游戏；团队版 1000GB 应对多人共享。",
+          "AI_FEATURE_TEXT_2": "基础版限 3 台，旗舰版支持 5 台，团队版可同时在线 20 台，按常用设备数量匹配。",
+          "AI_FEATURE_TEXT_3": "旗舰版包含 IPLC 专线游戏加速优化，团队版提供 VIP 高带宽节点，按年付整体费用更低。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按设备定档",
+          "AI_FEATURE_TITLE_3": "按线路择优",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到导入订阅的准备。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "Novabroad 为不同设备提供海外加速订阅，涵盖基础版、旗舰版与团队版三档套餐，按月流量、设备数量与节点线路区分。选择合适套餐后，在对应客户端导入订阅即可使用。",
+          "AI_HERO_SUBTITLE": "按设备选套餐，订阅即用",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "支持按月或按年付费",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 游戏加速优化",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月。按年付分别为 ¥150、¥350、¥850，流量与设备数逐档提升。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "先确认常用设备数量与每月大致流量，在基础版、旗舰版、团队版中确定档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量、设备上限与节点线路说明，确认是否满足流媒体或游戏加速需求。",
+          "AI_STEP_TEXT_3": "在对应客户端中按文档导入订阅链接，保存后选择节点即可开始使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_VISUAL_TITLE": "Novabroad 海外加速订阅",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、3 台设备；旗舰版 300GB、5 台设备；团队版 1000GB、20 台设备。按人数与流量选即可。",
+          "AI_FAQ_ANSWER_2": "按年付分别为 ¥150/年、¥350/年、¥850/年，相比月付更划算，适合确定长期使用的用户。",
+          "AI_FAQ_ANSWER_3": "旗舰版含 IPLC 专线，对游戏加速与高带宽场景做了优化；团队版提供 VIP 专属高带宽节点。",
+          "AI_FAQ_ANSWER_4": "在对应客户端中粘贴订阅链接并更新节点列表，具体步骤参见所选客户端的文档说明。",
+          "AI_FAQ_ANSWER_5": "旗舰版有 7x24 优先工单支持，团队版含专属客户经理服务，可按需选择。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "不同套餐的流量和设备数量怎么选？",
+          "AI_FAQ_QUESTION_2": "按年付和按月付有什么区别？",
+          "AI_FAQ_QUESTION_3": "IPLC 专线适合哪些使用场景？",
+          "AI_FAQ_QUESTION_4": "订阅链接如何导入客户端？",
+          "AI_FAQ_QUESTION_5": "遇到问题可以获取哪些支持？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "t85kyd.cn",
+    "host": "t85kyd.cn"
+  },
+  "file_hashes": {
+    "index.html": "c73c1426b6607140f6a0d61c2c648169bf3553031a1e26b35e68f89b0f2b6a75",
+    "sitemap.xml": "e8d1f9ec1aa7c8576eba7a6075aa92a0d5403361d0ce0286c3fcd8190716b1cb",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "60e75d6c6ed4567dd0fbf5d1422815ca8c59258bc1f562097774e6ec29d4ff11",
+    "robots.txt": "6ea96393b96b5b9ad505db71d4cacd4182430668f9be84bf1c98a5408dd56d50",
+    "1d11c58a1ab4738640024514aaa7ce03.txt": "7f42707e89cf0d4c596e4409ac6cc87cfbffcc4e726d705807106bb225bab788"
+  },
+  "revision": "df36168d9fbaaf4353f6dcf024e1649ec0ac32429f2cffc1798231377d5c51de"
+}
